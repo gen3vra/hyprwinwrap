@@ -1,0 +1,7 @@
+# This is a Linux-only plugin: store and check out every text file with LF
+# so that patches and diffs apply unchanged on any checkout.
+* text=auto eol=lf
+
+# Binary assets: never convert or diff them as text.
+*.ai  binary
+*.png binary
